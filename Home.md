@@ -5,7 +5,7 @@
 # Config-files wiki!
 
 ## Code styles
-* [PR / Commits Contribute](#)
+* [PR / Commits Contribute](https://github.com/vianch/config-files/wiki/Contributing)
 
 ## Guidelines
 * [Typewriter Guidelines](#)
