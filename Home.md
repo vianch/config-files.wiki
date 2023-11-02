@@ -4,13 +4,11 @@
 
 # Config-files wiki!
 
-## Code styles
 * [PR / Commits Contribute](https://github.com/vianch/config-files/wiki/Contributing)
-
-## Guidelines
 * [Typewriter Guidelines](https://github.com/vianch/config-files/wiki/TypeScript-guidelines)
 * [Docker commands](https://github.com/vianch/config-files/wiki/Docker-commands)
-* [Terminal Hacks](#)
+* [NGINX](https://github.com/vianch/config-files/wiki/NGINX-guide)
+* [Terminal Hacks (In progress)](#)
 
 
 
