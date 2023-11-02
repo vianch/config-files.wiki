@@ -8,7 +8,7 @@
 * [PR / Commits Contribute](https://github.com/vianch/config-files/wiki/Contributing)
 
 ## Guidelines
-* [Typewriter Guidelines](#)
+* [Typewriter Guidelines](https://github.com/vianch/config-files/wiki/TypeScript-guidelines)
 * [Terminal Hacks](#)
 
 
